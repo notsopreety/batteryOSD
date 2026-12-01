@@ -3,8 +3,9 @@ import QtQuick.Layouts
 import qs.Common
 import qs.Services
 import qs.Widgets
+import qs.DCommon.Widgets
 
-DankOSD {
+DOSD {
     id: root
 
     property int batteryPercentage: BatteryService.batteryLevel
@@ -202,7 +203,7 @@ DankOSD {
                         border.width: 1
                         Layout.alignment: Qt.AlignVCenter
 
-                        DankIcon {
+                        DIcon {
                             anchors.centerIn: parent
                             name: root.batteryIcon
                             size: 16
@@ -264,7 +265,7 @@ DankOSD {
                 anchors.horizontalCenter: parent.horizontalCenter
                 y: 0
 
-                DankIcon {
+                DIcon {
                     anchors.centerIn: parent
                     name: root.batteryIcon
                     size: 18
